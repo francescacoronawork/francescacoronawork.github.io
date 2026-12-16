@@ -5,17 +5,24 @@ Sito portfolio personale: un biglietto da visita online per mostrare progetti, p
 esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle sezioni.
 
 ## Decisioni prese
-- Struttura home (dic 2026): hook → Experience (subito dopo il titolo) → caso studio
-  OffSisters in evidenza → Awards → About → Education → Contact.
-- Priorità: il lavoro di comunicazione, PR, marketing ed eventi per OffSisters
-  (pagina `offsisters.html`, con la sezione "What I bring" sul valore trasferibile).
-- Cliccando Piano B nell'Experience si apre `piano-b.html` con WAVE by Vento,
-  Green&Blue Festival 2026 e La Terra chiamò (quest'ultimo senza foto per ora).
-- Premi in evidenza con icone "quasi 3D" disegnate da noi (SVG in `assets/img/premi/`,
-  generate da uno script): compasso d'oro, medaglia d'argento, coppa, stella.
-  Non usiamo i loghi ufficiali dei premi.
-- La coroncina accanto al nome, scorrendo, diventa un personaggino con occhi, braccia
-  e gambe che cammina in basso nello schermo (codice in `script.js`).
+- Struttura home (dic 2026, rivista): hook → About me → Projects (premi + schede
+  progetto) → Career (esperienze, caso studio OffSisters, studi e competenze) → Contact.
+  Menù: About, Projects, Career, Contact me.
+- Premi con i loghi/simboli ufficiali (in `assets/img/premi/`): il trofeo del Compasso
+  d'Oro (foto da adidesignmuseum.org), logo James Dyson Award e logo Distributed Design
+  (presi dal vecchio sito Readymag di Francesca). Niente riquadri grigi.
+  Cliccando un premio si apre la pagina del progetto; dentro la pagina c'è il link al sito
+  ufficiale del premio:
+  - Compasso d'Oro Young: https://www.adi-design.org/xxix-compasso-d-oro.html
+  - James Dyson Award: https://www.jamesdysonaward.org/it-IT/2024/project/staineraser
+  - Distributed Design Award (2023): https://distributeddesign.eu/and-the-winners-of-the-2023-distributed-design-awards-are/
+- Pagine progetto con testi e immagini dal vecchio sito Readymag
+  (https://readymag.website/u1249454974/4776211/), stesso stile di OffSisters e Piano B.
+- Incontri e Breafit sono sotto NDA: in home solo copertina sfocata, senza pagina.
+- Pandistelle e Prestige Italia: solo una riga di testo in home (nessuna immagine).
+- La coroncina che camminava è stata tolta (dic 2026): resta ferma accanto al nome.
+- Cliccando Piano B nella Career si apre `piano-b.html` (WAVE by Vento, Green&Blue
+  Festival 2026, La Terra chiamò senza foto per ora).
 - Look: pulito, solo bianco e nero.
 - Font: Alte Haas Grotesk (Regular e Bold), file in `assets/fonts/`.
 - Icona del sito (favicon): la coroncina disegnata accanto al nome nel CV.
@@ -27,6 +34,7 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
 - `index.html` – home page
 - `offsisters.html` – caso studio OffSisters (foto ed estratti dalla presentazione 2026)
 - `piano-b.html` – progetti con Piano B (foto dal sito pianob.it, credito "Photos: Piano B")
+- `stain-eraser.html`, `virgilio.html`, `my-sandy-friend.html`, `b-cube.html`, `some-more.html` – pagine progetto
 - `style.css` – grafica (colori, font, spaziature)
 - `script.js` – piccole animazioni e menù su telefono
 - `assets/fonts/` – font Alte Haas Grotesk
@@ -34,7 +42,8 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
 - `assets/img/corona.png` – coroncina ritagliata dal CV in alta risoluzione
 - `assets/img/francesca.jpg` – foto presa dal CV
 - `assets/img/offsisters/`, `assets/img/pianob/` – foto delle pagine progetto
-- `assets/img/premi/` – icone 3D dei premi
+- `assets/img/premi/` – loghi ufficiali dei premi
+- `assets/img/progetti/` – immagini delle pagine progetto (dal vecchio sito Readymag)
 
 - CV in PDF: tolto per ora (il telefono non deve essere pubblico). Il pulsante
   "Download CV" è nascosto in `index.html`; da rimettere con un PDF senza telefono.
@@ -56,10 +65,10 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
 Dalla cartella del progetto: `python3 -m http.server 4321` e poi aprire http://127.0.0.1:4321
 
 ## Da fare / prossimi passi
-- Verificare l'anno del Distributed Design Award per Virgilio: il CV dice 2024, il sito
-  distributeddesign.eu lo indica tra i vincitori 2023.
+- Distributed Design Award: sul sito ora c'è 2023 (come la pagina ufficiale); nel CV c'è 2024,
+  da correggere nel CV.
 - Foto per La Terra chiamò; ruolo preciso di Francesca nei singoli progetti Piano B.
-- Pagine progetto per Stain Eraser, Virgilio, Pandistelle (immagini e descrizioni).
+- Eventuali immagini per Pandistelle (Barilla) se si vuole una pagina anche per lui.
 - Decidere lingua del sito (inglese, italiano o entrambe).
 - Decidere se mostrare il numero di telefono pubblicamente.
 - Rimettere il "Download CV" con un PDF senza numero di telefono.
