@@ -204,8 +204,6 @@ a.work:hover .work__img img { transform: scale(1.04); }
 a.work:hover .work__title { text-decoration: underline; text-decoration-thickness: 3px; }
 .work__text { color: #333; max-width: 46ch; }
 .work__awards { display: inline-block; margin-top: 12px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; border-top: 1.5px solid var(--black); padding-top: 6px; }
-.work--nda .work__img img { filter: grayscale(1) blur(2px); opacity: .6; }
-.work--nda .tag { top: -.4em; }
 .feature--light { background: var(--white); color: var(--black); border: 1.5px solid var(--black); }
 .feature--light .feature__text { color: #333; }
 .feature--light .label { color: var(--grey); }

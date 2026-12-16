@@ -18,7 +18,8 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
   - Distributed Design Award (2023): https://distributeddesign.eu/and-the-winners-of-the-2023-distributed-design-awards-are/
 - Pagine progetto con testi e immagini dal vecchio sito Readymag
   (https://readymag.website/u1249454974/4776211/), stesso stile di OffSisters e Piano B.
-- Incontri e Breafit sono sotto NDA: in home solo copertina sfocata, senza pagina.
+- Incontri (tesi magistrale 2025) e Breafit (2023, con Spark Reply) NON sono sotto NDA:
+  hanno la loro pagina come gli altri progetti.
 - Pandistelle e Prestige Italia: solo una riga di testo in home (nessuna immagine).
 - La coroncina che camminava è stata tolta (dic 2026): resta ferma accanto al nome.
 - Cliccando Piano B nella Career si apre `piano-b.html` (WAVE by Vento, Green&Blue
@@ -34,7 +35,7 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
 - `index.html` – home page
 - `offsisters.html` – caso studio OffSisters (foto ed estratti dalla presentazione 2026)
 - `piano-b.html` – progetti con Piano B (foto dal sito pianob.it, credito "Photos: Piano B")
-- `stain-eraser.html`, `virgilio.html`, `my-sandy-friend.html`, `b-cube.html`, `some-more.html` – pagine progetto
+- `stain-eraser.html`, `virgilio.html`, `incontri.html`, `breafit.html`, `my-sandy-friend.html`, `b-cube.html`, `some-more.html` – pagine progetto
 - `style.css` – grafica (colori, font, spaziature)
 - `script.js` – piccole animazioni e menù su telefono
 - `assets/fonts/` – font Alte Haas Grotesk
