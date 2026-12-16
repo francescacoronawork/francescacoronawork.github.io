@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://francescacorona00-fraco.github.io/sitemap.xml

@@ -1,0 +1,30 @@
+document.documentElement.classList.add("js");
+
+// Menù su telefono
+const nav = document.querySelector('.nav');
+const toggle = document.querySelector('.nav__toggle');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('.nav__links a').forEach(a =>
+  a.addEventListener('click', () => nav.classList.remove('open'))
+);
+
+// Linea sotto il menù quando si scorre
+addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 10), { passive: true });
+
+// Elementi che compaiono scorrendo
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Evidenzia nel menù la sezione in cui ti trovi
+const links = [...document.querySelectorAll('.nav__links a')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
