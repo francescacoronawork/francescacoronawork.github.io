@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs>
+  <radialGradient id="trsh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <linearGradient id="trgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="trC" x1="0" x2="1"><stop offset="0" stop-color="#7A520A"/><stop offset=".22" stop-color="#E3AE2F"/><stop offset=".38" stop-color="#FFF3C4"/><stop offset=".6" stop-color="#E3AE2F"/><stop offset="1" stop-color="#7A520A"/></linearGradient>
+  <linearGradient id="trB" x1="0" x2="1"><stop offset="0" stop-color="#1a1a1a"/><stop offset=".35" stop-color="#555"/><stop offset="1" stop-color="#111"/></linearGradient>
+</defs>
+<ellipse cx="100" cy="186" rx="62" ry="9" fill="url(#trsh)"/>
+<path d="M52 44 C18 44 18 96 62 104" fill="none" stroke="#B67F12" stroke-width="10" stroke-linecap="round"/>
+<path d="M148 44 C182 44 182 96 138 104" fill="none" stroke="#7A520A" stroke-width="10" stroke-linecap="round"/>
+<path d="M50 42 C22 44 22 92 60 101" fill="none" stroke="#FFF3C4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M46 30 H154 V60 C154 102 128 122 100 124 C72 122 46 102 46 60 Z" fill="url(#trC)"/>
+<ellipse cx="100" cy="30" rx="54" ry="9" fill="#B67F12"/><ellipse cx="100" cy="30" rx="48" ry="6" fill="#7A520A"/>
+<path d="M90 122 H110 L114 148 H86 Z" fill="url(#trC)"/>
+<rect x="74" y="146" width="52" height="10" rx="3" fill="url(#trC)"/>
+<rect x="62" y="156" width="76" height="24" rx="4" fill="url(#trB)"/>
+<rect x="66" y="159" width="68" height="2.5" rx="1" fill="#fff" opacity=".35"/>
+<text x="102" y="100" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="54" fill="#7A520A">1</text>
+<text x="99" y="97" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="54" fill="#FFF3C4">1</text>
+<text x="100" y="98" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="54" fill="#E3AE2F">1</text>
+<path d="M60 40 C60 70 66 92 80 106" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+</svg>
