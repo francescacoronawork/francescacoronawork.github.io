@@ -28,13 +28,15 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
   "Download CV" è nascosto in `index.html`; da rimettere con un PDF senza telefono.
 
 ## Online
-- Indirizzo del sito: https://francescacorona00-fraco.github.io/
-- Repository GitHub (pubblica): https://github.com/francescacorona00-fraco/francescacorona00-fraco.github.io
+- Indirizzo del sito: https://francescacoronawork.github.io/
+- Repository GitHub (pubblica): https://github.com/francescacoronawork/francescacoronawork.github.io
+- La repo sta nell'organizzazione GitHub gratuita `francescacoronawork` (creata a dic 2026),
+  che appartiene all'account personale di Francesca `francescacorona00-fraco`.
+  Il nome "francescacorona" su GitHub non era disponibile.
 - Pubblicato con GitHub Pages dal ramo `main`: ogni `git push` aggiorna il sito in ~1 minuto.
 - Il Mac è collegato all'account GitHub `francescacorona00-fraco` tramite GitHub CLI
   (`~/.local/bin/gh`), login salvato nel portachiavi.
-- Possibili evoluzioni del nome: organizzazione GitHub gratuita "francescacorona"
-  (→ francescacorona.github.io) oppure dominio `francescacorona.it` (era libero a dic 2026;
+- Possibile evoluzione: dominio `francescacorona.it` (era libero a dic 2026;
   `francescacorona.com` è già preso). Se cambia l'indirizzo, aggiornare gli URL in
   `index.html`, `robots.txt` e `sitemap.xml`.
 
