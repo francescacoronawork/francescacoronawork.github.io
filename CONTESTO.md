@@ -22,6 +22,10 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
   hanno la loro pagina come gli altri progetti.
 - Pandistelle e Prestige Italia: solo una riga di testo in home (nessuna immagine).
 - La coroncina che camminava è stata tolta (dic 2026): resta ferma accanto al nome.
+- Pagina OffSisters: copertina = foto del cerchio di squadra (`offsisters/cerchio.jpg`);
+  sezione "On Instagram" con 4 reel dentro dei telefoni disegnati (incorporati da Instagram,
+  non scaricati: se un reel viene cancellato su Instagram, sparisce anche dal sito).
+- Nella Career non compare più la fotina al passaggio del mouse.
 - Cliccando Piano B nella Career si apre `piano-b.html` (WAVE by Vento, Green&Blue
   Festival 2026, La Terra chiamò senza foto per ora).
 - Look: pulito, solo bianco e nero.
