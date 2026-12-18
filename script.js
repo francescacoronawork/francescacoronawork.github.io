@@ -32,7 +32,18 @@ document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
 document.querySelectorAll('[data-open]').forEach(btn => {
   const pop = document.getElementById(btn.dataset.open);
   if (!pop) return;
-  btn.addEventListener('click', () => { pop.showModal(); pop.scrollTop = 0; });
+  const imgs = [...pop.querySelectorAll('img')];
+  // appena passi sopra la scheda (o la tocchi) le foto iniziano a caricarsi
+  const preload = () => imgs.forEach(img => { img.loading = 'eager'; });
+  btn.addEventListener('pointerenter', preload, { once: true });
+  btn.addEventListener('focus', preload, { once: true });
+  btn.addEventListener('touchstart', preload, { once: true, passive: true });
+  // ogni foto compare con una dissolvenza quando è pronta
+  imgs.forEach(img => {
+    const done = () => img.classList.add('loaded');
+    if (img.complete && img.naturalWidth) done(); else { img.addEventListener('load', done); img.addEventListener('error', done); }
+  });
+  btn.addEventListener('click', () => { preload(); pop.showModal(); pop.scrollTop = 0; });
 });
 document.querySelectorAll('.pop').forEach(pop => {
   pop.querySelector('.pop__close').addEventListener('click', () => pop.close());
