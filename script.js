@@ -55,5 +55,19 @@ document.querySelectorAll('.pop').forEach(pop => {
   });
 });
 
+// ---------- Stop motion: cambia foto ogni 0,18 secondi, solo quando è visibile ----------
+document.querySelectorAll('.stopmotion').forEach(box => {
+  const frames = [...box.querySelectorAll('img')];
+  if (frames.length < 2) return;
+  const fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, timer = null;
+  const avanti = () => { frames[i].classList.remove('on'); i = (i + 1) % frames.length; frames[i].classList.add('on'); };
+  if (fermo) return;
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting && !timer) timer = setInterval(avanti, 180);
+    if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
+  }).observe(box);
+});
+
 // ---------- Linea sotto il menù quando si scorre ----------
 addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', scrollY > 10), { passive: true });

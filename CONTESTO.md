@@ -90,3 +90,6 @@ Dalla cartella del progetto: `python3 -m http.server 4321` e poi aprire http://1
 - Decidere lingua del sito (inglese, italiano o entrambe).
 - Decidere se mostrare il numero di telefono pubblicamente.
 - Rimettere il "Download CV" con un PDF senza numero di telefono.
+- Some more: copertina = pagina rossa serigrafata del libro (`cover/more-libro.jpg`). In cima alla
+  sezione Book c'è lo stop motion ripreso da Readymag: 11 foto in `assets/img/progetti/more/stop/`
+  che si alternano ogni 0,18 secondi (si ferma quando non è visibile).

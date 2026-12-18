@@ -411,6 +411,10 @@ a.work:hover .work__title { text-decoration: underline; text-decoration-thicknes
   width: min(1240px, calc(100vw - 32px)); max-height: calc(100svh - 32px);
   background: var(--white); color: var(--black); overflow-y: auto; overscroll-behavior: contain;
 }
+/* Stop motion (pagina Some more): le foto si alternano velocemente */
+.stopmotion { position: relative; aspect-ratio: 3/2; overflow: hidden; background: var(--soft); }
+.stopmotion img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.stopmotion img.on { opacity: 1; }
 .pop::backdrop { background: rgba(0,0,0,.82); }
 .pop[open] { animation: popIn .35s var(--ease); }
 @keyframes popIn { from { opacity: 0; transform: translateY(30px); } }
