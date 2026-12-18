@@ -361,8 +361,22 @@ a.work:hover .work__title { text-decoration: underline; text-decoration-thicknes
   width: 84px; height: 22px; border-radius: 999px; background: var(--black); z-index: 2; pointer-events: none;
 }
 /* il riquadro di Instagram è spostato in modo che si veda solo il video o la foto */
-.phone__screen { position: absolute; left: 0; width: 100%; overflow: hidden; }
-.phone__frame iframe { position: absolute; top: -54px; border: 0; }
+/* il video vero di Instagram riempie lo schermo (si vede solo il video) */
+.phone__screen { position: absolute; inset: 0; overflow: hidden; }
+.phone__frame iframe { position: absolute; top: -54px; left: -84px; width: 448px; height: 614px; border: 0; }
+/* interfaccia scura dei Reel disegnata sopra il video (non blocca i clic) */
+.ig { position: absolute; inset: 0; pointer-events: none; color: #fff; font-size: 13px; line-height: 1.3; z-index: 1; }
+.ig svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
+.ig__top { position: absolute; top: 0; left: 0; right: 0; height: 74px; padding: 38px 16px 0; display: flex; justify-content: space-between; align-items: flex-start;
+  background: linear-gradient(rgba(0,0,0,.55), transparent); }
+.ig__top b { font-size: 19px; letter-spacing: -.01em; }
+.ig__side { position: absolute; right: 12px; bottom: 96px; display: flex; flex-direction: column; gap: 20px; }
+.ig__bottom { position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 52px 22px 14px; display: flex; flex-direction: column; gap: 8px;
+  background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+.ig__user { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.ig__user img { width: 28px; height: 28px; border-radius: 50%; }
+.ig__user i { font-style: normal; font-weight: 700; border: 1px solid rgba(255,255,255,.7); border-radius: 8px; padding: 2px 8px; font-size: 12px; }
+.ig__cap { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .phones__more { margin-top: 8px; font-size: clamp(18px, 1.6vw, 22px); }
 .phones__more a { font-weight: 700; }
 .phone figcaption { margin-top: 14px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; max-width: 300px; }
