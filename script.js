@@ -55,18 +55,25 @@ document.querySelectorAll('.pop').forEach(pop => {
   });
 });
 
-// ---------- Stop motion: cambia foto ogni 0,18 secondi, solo quando è visibile ----------
+// ---------- Stop motion: una foto ogni mezzo secondo, solo quando è visibile ----------
 document.querySelectorAll('.stopmotion').forEach(box => {
   const frames = [...box.querySelectorAll('img')];
   if (frames.length < 2) return;
-  const fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let i = 0, timer = null;
-  const avanti = () => { frames[i].classList.remove('on'); i = (i + 1) % frames.length; frames[i].classList.add('on'); };
-  if (fermo) return;
-  new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && !timer) timer = setInterval(avanti, 180);
-    if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
-  }).observe(box);
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let i = 0, timer = null, pronto = false, visibile = false;
+  const avanti = () => {
+    const prossima = frames[(i + 1) % frames.length];
+    prossima.classList.add('on');          // prima mostro la nuova...
+    frames[i].classList.remove('on');      // ...poi tolgo la vecchia: niente lampi
+    i = (i + 1) % frames.length;
+  };
+  const aggiorna = () => {
+    if (pronto && visibile && !timer) timer = setInterval(avanti, 500);
+    if (!visibile && timer) { clearInterval(timer); timer = null; }
+  };
+  // parte solo quando tutte le foto sono caricate e pronte
+  Promise.all(frames.map(img => img.decode().catch(() => {}))).then(() => { pronto = true; aggiorna(); });
+  new IntersectionObserver(([e]) => { visibile = e.isIntersecting; aggiorna(); }).observe(box);
 });
 
 // ---------- Linea sotto il menù quando si scorre ----------

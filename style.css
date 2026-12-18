@@ -412,7 +412,7 @@ a.work:hover .work__title { text-decoration: underline; text-decoration-thicknes
   background: var(--white); color: var(--black); overflow-y: auto; overscroll-behavior: contain;
 }
 /* Stop motion (pagina Some more): le foto si alternano velocemente */
-.stopmotion { position: relative; aspect-ratio: 3/2; overflow: hidden; background: var(--soft); }
+.stopmotion { position: relative; aspect-ratio: 3/2; overflow: hidden; background: #2b2a28; }
 .stopmotion img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
 .stopmotion img.on { opacity: 1; }
 .pop::backdrop { background: rgba(0,0,0,.82); }
