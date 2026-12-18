@@ -27,8 +27,15 @@ esperienze e contatti. Una sola pagina che scorre, con un menù che porta alle s
   Il video è quello vero di Instagram (incorporato, non scaricato: se il reel viene cancellato
   sparisce anche dal sito); sopra è disegnata da noi l'interfaccia scura dei Reel
   (scritta Reels, icone, foto profilo `offsisters/avatar.jpg`, didascalia in inglese).
-- OffSisters è anche il primo dei Projects in home (copertina: foto del cerchio).
+- OffSisters è il primo dei Projects in home e occupa due spazi (copertina: foto del cerchio).
   Il blocco nero "Featured case study" nella Career è stato tolto.
+- Pagina OffSisters: eventi e kit/merch sono schede cliccabili che aprono una finestra a comparsa
+  con foto e breve descrizione (testi dalla presentazione 2026). Foto in `assets/img/offsisters/eventi/`,
+  prese dalla cartella "OFFSISTERS/materiale per sito" sulla Scrivania. Eventi: Offlympics, GGWCup,
+  workshop con Scomodo, Back to the Street, Spazio Sammartini, GirlPower Copenhagen, One More Game.
+  Logo orizzontale in `assets/img/offsisters/logo-orizzontale.svg`.
+- I link a style.css e script.js hanno `?v=data`: quando si cambiano, aggiornare il numero
+  così i visitatori non vedono la versione vecchia.
 - Nella Career non compare più la fotina al passaggio del mouse.
 - Cliccando Piano B nella Career si apre `piano-b.html` (WAVE by Vento, Green&Blue
   Festival 2026, La Terra chiamò senza foto per ora).
